@@ -124,3 +124,115 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 Learner confirmed satisfaction with the overall website and brand direction and requested no further major design changes. This is design approval, not approval to merge an unreviewed pull request.
 
 Implementation commit: `9dc36ab`. Published to the feature branch over SSH with the reviewed learning record. [PR #2](https://github.com/pranjalptll1210-alt/is117-brand-studio/pull/2) targets `main`; learner explicitly requested review before merge. Final local checks passed formatting/lint, 7 server tests and 14 browser tests. Merge and deployment have not occurred.
+
+
+
+## Review 2 — Plan — OFFHOUR T-shirt
+
+**Student:** Pranjal Patel  
+**Course:** IS117-005  
+**Date:** November 16, 2026
+
+### 1. Audience and Goal
+
+OFFHOUR is a streetwear brand concept for college students and young adults ages 18–30 who enjoy minimalist fashion and expressing their individuality.
+
+Our brand promise is everyday streetwear for expressing yourself on your own terms.
+
+**Tagline:** Off the clock. On your terms.  
+**Brand archetype:** Rebel
+
+The goal is to make a plain white T-shirt feel like part of someone's personal style while keeping shopping simple.
+
+### 2. Two Design Approaches
+
+**Approach A — Modernist Editorial Design**
+
+Uses a clean layout, bold typography, dark colors, burgundy accents, and clear product information.
+
+**Advantage:** Easy navigation while maintaining a bold streetwear identity.
+
+**Approach B — Postmodernist Experimental Design**
+
+Uses more expressive typography, unusual layouts, and playful visual elements.
+
+**Advantage:** More creative and attention-grabbing.
+
+**Limitation:** May make product details harder to find.
+
+**My decision:** I chose Approach A because it balances creativity with usability. It fits OFFHOUR's brand identity without making the shopping process confusing.
+
+### 3. User Stories and Observable Checks
+
+**Story 1 — Explore the T-shirt**
+
+As a student, I want to see different views of the shirt before deciding if I like it.
+
+**Check:** Click Front, Back, and Angled and confirm the product image changes.
+
+**Story 2 — Choose a Size**
+
+As a shopper, I want to select my size before adding the shirt to my bag.
+
+**Check:** Try adding the shirt without a size, then select a size and try again.
+
+**Story 3 — Simulated Checkout**
+
+As a shopper, I want to complete a practice checkout without making a real payment.
+
+**Check:** Submit a simulated order, verify it was saved in SQLite, restart the application, and confirm the saved order can still be retrieved.
+
+**Story 4 — Find Styling Ideas**
+
+As a student, I want outfit ideas so I can imagine different ways to wear the shirt.
+
+**Check:** Locate the three free outfit ideas without signing up or purchasing anything.
+
+### 4. Essential Website Features
+
+- Product gallery with three views
+- Size selection
+- Demo shopping bag
+- Mobile-friendly layout
+- Free styling guide
+- Simulated checkout without real payments
+- Node.js backend with SQLite database
+- Order confirmation and persistent demo order records
+
+### 5. Visual Choices and Persuasion
+
+OFFHOUR uses black, charcoal, off-white, and burgundy. The typography is bold, and the layout has a modern editorial style.
+
+**Reciprocity:** Offer three free styling ideas without requiring a purchase.
+
+**Liking:** Use relatable streetwear visuals and a brand story focused on individuality.
+
+These elements help customers connect with the brand without fake reviews or misleading claims.
+
+### 6. SQLite and Checkout Plan
+
+The current website includes a temporary demo bag but does not yet have persistent checkout.
+
+For the next implementation stage, the site needs:
+
+1. A simulated checkout form using fictional customer information.
+2. A backend endpoint that saves a demo order.
+3. A SQLite database to store order details.
+4. A confirmation page or message.
+5. A way to reopen and verify the saved order after restarting the server.
+
+No real payments or sensitive payment information will be collected.
+
+**Status:** Backend checkout and SQLite persistence are planned, not yet verified as completed.
+
+### 7. Peer Review and Next Steps
+
+Peer feedback has identified two useful areas for review: clarifying the target audience and documenting a visitor test for the product gallery.
+
+The next steps are to respond to the feedback, test the planned user stories, link relevant commits, and document verification.
+
+**Open question:** How can we make the simulated checkout simple while meeting the SQLite database requirement?
+
+### 8. AI Assistance Disclosure
+
+ChatGPT helped organize this plan and write checkable user stories based on my existing OFFHOUR decisions. I am responsible for reviewing the content and verifying future implementation results.
