@@ -125,8 +125,6 @@ Learner confirmed satisfaction with the overall website and brand direction and 
 
 Implementation commit: `9dc36ab`. Published to the feature branch over SSH with the reviewed learning record. [PR #2](https://github.com/pranjalptll1210-alt/is117-brand-studio/pull/2) targets `main`; learner explicitly requested review before merge. Final local checks passed formatting/lint, 7 server tests and 14 browser tests. Merge and deployment have not occurred.
 
-
-
 ## Review 2 — Plan — OFFHOUR T-shirt
 
 **Student:** Pranjal Patel  

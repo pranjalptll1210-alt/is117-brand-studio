@@ -47,8 +47,7 @@ function renderBag() {
 
   const item = document.createElement("li");
 
-  item.textContent =
-    `White T-Shirt — Size ${bag.size} — Quantity ${bag.quantity} — Total $${bag.total.toFixed(2)}`;
+  item.textContent = `White T-Shirt — Size ${bag.size} — Quantity ${bag.quantity} — Total $${bag.total.toFixed(2)}`;
 
   bagItems.appendChild(item);
 
@@ -80,7 +79,7 @@ function renderOrders() {
           <p><strong>Quantity:</strong> ${order.quantity}</p>
           <p><strong>Total:</strong> $${order.total.toFixed(2)}</p>
         </article>
-      `
+      `,
     )
     .join("");
 }
@@ -90,8 +89,7 @@ quantityInput.addEventListener("input", updateTotal);
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  const selectedSize =
-    document.querySelector('input[name="size"]:checked');
+  const selectedSize = document.querySelector('input[name="size"]:checked');
 
   const quantity = Number(quantityInput.value);
 
@@ -103,11 +101,7 @@ form.addEventListener("submit", function (event) {
     return;
   }
 
-  if (
-    !Number.isInteger(quantity) ||
-    quantity < 1 ||
-    quantity > 5
-  ) {
+  if (!Number.isInteger(quantity) || quantity < 1 || quantity > 5) {
     quantityError.hidden = false;
     return;
   }
@@ -115,14 +109,12 @@ form.addEventListener("submit", function (event) {
   bag = {
     size: selectedSize.value,
     quantity: quantity,
-    total: PRICE * quantity
+    total: PRICE * quantity,
   };
 
   renderBag();
 
-  document
-    .getElementById("demo-bag")
-    .scrollIntoView({ behavior: "smooth" });
+  document.getElementById("demo-bag").scrollIntoView({ behavior: "smooth" });
 });
 
 clearBagButton.addEventListener("click", function () {
@@ -139,19 +131,17 @@ placeOrderButton.addEventListener("click", function () {
   }
 
   if (!customerName.value.trim()) {
-    orderMessage.textContent =
-      "Enter a fake demo customer name.";
+    orderMessage.textContent = "Enter a fake demo customer name.";
     return;
   }
 
-  const reference =
-    "OFF-" + Math.floor(100000 + Math.random() * 900000);
+  const reference = "OFF-" + Math.floor(100000 + Math.random() * 900000);
 
   const order = {
     reference: reference,
     size: bag.size,
     quantity: bag.quantity,
-    total: bag.total
+    total: bag.total,
   };
 
   const orders = getOrders();
@@ -161,8 +151,7 @@ placeOrderButton.addEventListener("click", function () {
   saveOrders(orders);
   renderOrders();
 
-  orderMessage.textContent =
-    `Demo order placed. Reference ${reference}. Total $${bag.total.toFixed(2)}.`;
+  orderMessage.textContent = `Demo order placed. Reference ${reference}. Total $${bag.total.toFixed(2)}.`;
 
   bag = null;
 
