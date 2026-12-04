@@ -387,33 +387,76 @@
         <p class="story-signoff" aria-hidden="true">OFFHOUR /</p>
       </section>
       <section
-        id="demo-bag"
-        class="bag-section wrap"
-        aria-labelledby="bag-title"
-      >
-        <div>
-          <p class="eyebrow">06 / YOUR DEMO BAG</p>
-          <h2 id="bag-title">Your demo bag.</h2>
-        </div>
-        <div class="bag-details">
-          <p
-            id="bag-status"
-            class="bag-message"
-            role="status"
-            aria-live="polite"
-            aria-atomic="true"
-          >
-            Your demo bag is empty. Choose a size to try it.
-          </p>
-          <ul id="bag-items" class="bag-items"></ul>
-          <button id="clear-bag" class="text-button" type="button" disabled>
-            Empty demo bag
-          </button>
-          <p class="field-help">
-            The bag resets when this page reloads. There is no checkout.
-          </p>
-        </div>
-      </section>
+  id="demo-bag"
+  class="bag-section wrap"
+  aria-labelledby="bag-title"
+>
+  <div>
+    <p class="eyebrow">06 / YOUR DEMO BAG</p>
+    <h2 id="bag-title">Your demo bag.</h2>
+  </div>
+
+  <div class="bag-details">
+
+    <p
+      id="bag-status"
+      class="bag-message"
+      role="status"
+      aria-live="polite"
+    >
+      Your demo bag is empty. Choose a size and quantity to try it.
+    </p>
+
+    <ul id="bag-items" class="bag-items"></ul>
+
+    <button
+      id="clear-bag"
+      class="text-button"
+      type="button"
+      disabled
+    >
+      Empty demo bag
+    </button>
+
+    <hr />
+
+    <h3>Demo Checkout</h3>
+
+    <p class="field-help">
+      Classroom demo only. Do not enter real payment information.
+    </p>
+
+    <label for="customer-name">Demo customer name</label>
+
+    <input
+      id="customer-name"
+      type="text"
+      placeholder="Demo Customer"
+    />
+
+    <button
+      id="place-order"
+      class="button button-primary"
+      type="button"
+    >
+      Place demo order
+    </button>
+
+    <p
+      id="order-message"
+      class="bag-message"
+      role="status"
+      aria-live="polite"
+    ></p>
+
+    <h3>Order History</h3>
+
+    <div id="order-history">
+      <p>No demo orders yet.</p>
+    </div>
+
+  </div>
+</section>
     </main>
 
     <footer class="site-footer wrap">
